@@ -1,0 +1,9 @@
+gem 'bcrypt'
+gem 'pg'
+gem 'sidekiq'
+gem 'redis'
+gem 'rspec-rails', group: [:development, :test]
+gem 'factory_bot_rails', group: [:development, :test]
+gem 'faker', group: [:development, :test]
+gem 'rack-attack'
+gem 'kaminari'

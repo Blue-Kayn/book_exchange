@@ -1,0 +1,11 @@
+# Honest commit checklist
+- chore: initialize rails app
+- chore: add rspec config
+- feat: add auth (User + has_secure_password)
+- feat: add domain models and migrations
+- feat: implement controllers and routes
+- feat: add background jobs and mailers (if any)
+- test: add model/request specs
+- docs: README and API docs
+- ci: GitHub Actions
+- infra: Docker + docker-compose
